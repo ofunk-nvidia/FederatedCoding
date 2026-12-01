@@ -1,0 +1,375 @@
+{
+  "scope": "D:\\srv\\github\\ofunk-nvidia\\FederatedCoding",
+  "id": "github-ofunk-nvidia-federatedcoding-cbc5a21a",
+  "documents": [
+    {
+      "documentId": "041568d4e053dddfe49b27e9dacd4749769f9c7c9e33e3161ac64f53780a9051",
+      "revision": "0e3e0d410d69beda618193f2921ade54ec96748469ab7d763f15d5d2fbd5cfb7",
+      "generation": 1,
+      "kind": "agent-instructions",
+      "name": "D:\\srv\\github\\ofunk-nvidia\\FederatedCoding\\AGENTS.md",
+      "path": "documents/041568d4e053-AGENTS.md",
+      "originalContentHash": "43ae85b3914272d8a6d4587156e1728d76be9b21f06c979b9218813183db767b"
+    },
+    {
+      "documentId": "ccc478ea9d1a8c25dd1a71181a30bf3de1d87c43f828ee391d6b0374c8efd215",
+      "revision": "f3cf51ebc34c33eec560228d07788eafc49d2e24fd65584151697a07180e5f07",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk-nvidia\\FederatedCoding\\CONTRIBUTING.md",
+      "path": "documents/ccc478ea9d1a-CONTRIBUTING.md",
+      "originalContentHash": "1858751b238f5241d7b499bc368f7723ef7175102bfbfdf6342f2e2102b6e45e"
+    },
+    {
+      "documentId": "07efe151a77e06d0cd2e874801a70b2faad9c6ff299ff6cb12d7ebd07e243101",
+      "revision": "0d7e1b80710f9f6c518fe946149eea8ca823487916de39c86dcedab194642e3d",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk-nvidia\\FederatedCoding\\de\\CONTRIBUTING.md",
+      "path": "documents/07efe151a77e-CONTRIBUTING.md",
+      "originalContentHash": "bb041b783092b1a00e6ee63ae141af17b76fbc42ceb212688361a88853029036"
+    },
+    {
+      "documentId": "07a9f0ba32ee47a96f71ab1154536a710b67b0f86bf84189c691bf8851a81b1d",
+      "revision": "2d647d525056fc54ba35d95de87a0aa5bc6a79a6e0ca666292d6f1c4ea13cae4",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk-nvidia\\FederatedCoding\\de\\OPEN_SOURCE_BASELINE.md",
+      "path": "documents/07a9f0ba32ee-OPEN_SOURCE_BASELINE.md",
+      "originalContentHash": "46cfa3a705da0c1b6fe502051dc4a2dfada54fd7a9ecc0cdc5bd7e79b838383c"
+    },
+    {
+      "documentId": "bef432c1457faab5ee698f35638250e3b69d597479885b83d727627fe03ddccf",
+      "revision": "fa11d0ee48c4d0030ff9ab99f526f759227ae4fa8b58718548b00bff1aa98c50",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk-nvidia\\FederatedCoding\\de\\PUBLICATION_POLICY.md",
+      "path": "documents/bef432c1457f-PUBLICATION_POLICY.md",
+      "originalContentHash": "b720ec8758b2aa805692c9d6cdce7e3098303a668e80324e1ac800aa86f29e53"
+    },
+    {
+      "documentId": "0a09178eaf0af8d0c250c4eeb951feb39fc22925dc8d1c0fae04ba0e861c416d",
+      "revision": "3cc2b2ddb977a1749d31cd4d50b18111aeac715162dc132297feea2e891e6a9f",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk-nvidia\\FederatedCoding\\de\\README.md",
+      "path": "documents/0a09178eaf0a-README.md",
+      "originalContentHash": "4b65504757fdca382982405af7dd938f4c076570244efc5161a34f1a7a49f63a"
+    },
+    {
+      "documentId": "1fc5f4d0c23bccd65255f2d8a64dc7e08e7703b564104a679bae89ec729757d4",
+      "revision": "abe4554b79f1a7efd3d998156d18bd0beaaf28bdcef2806277087c39c4205745",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk-nvidia\\FederatedCoding\\de\\SECURITY.md",
+      "path": "documents/1fc5f4d0c23b-SECURITY.md",
+      "originalContentHash": "89071beed325a2d35cf63bf6f1ee6f36f24b171c22c4f489c2aaa5415a04142b"
+    },
+    {
+      "documentId": "b7fc50ce0983bb9e88e59f8e547cdf3cc3b10311790b05dd315ef261944af7d0",
+      "revision": "a74ad2764f8f72c5b1e03af66ddd94c8cf6519ec224555c971fbc8ae79eb94d3",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk-nvidia\\FederatedCoding\\de\\THIRD_PARTY_NOTICES.md",
+      "path": "documents/b7fc50ce0983-THIRD_PARTY_NOTICES.md",
+      "originalContentHash": "b2abab7ad1273c6301a4ec4fb651cb999c0f0b9c1632e551109798908080145e"
+    },
+    {
+      "documentId": "d3817def7474514b16a78c05523ebea3670283f5d74121eb8c40200864d5622d",
+      "revision": "0b6a15c5b10f534b0a4d0e91485474855306be8c46a57ffcc5b3c37f73d7a86e",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk-nvidia\\FederatedCoding\\docs\\de\\architecture.md",
+      "path": "documents/d3817def7474-architecture.md",
+      "originalContentHash": "6b45933e8b4dc1bce65125ca879c95f23163bdf5b3d61766078c8689113f5a87"
+    },
+    {
+      "documentId": "ee8d7f45f9d41f604446412622209a5e557f8884e2fa3cdd4344dbfdb1d9a9c8",
+      "revision": "cfa318a0fe0b94c5f709c25297bfa8f7090bb8bd158b6ee268b8dfab14dd0e88",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk-nvidia\\FederatedCoding\\docs\\de\\deployment.md",
+      "path": "documents/ee8d7f45f9d4-deployment.md",
+      "originalContentHash": "4526fff97a72b536f6e83d35751ae3f248c5054c9c2e30adf7b8b09d547631b8"
+    },
+    {
+      "documentId": "1de9fe11d8ad1c6ccc770174d8172d465b42ab9be1b638c4c222a1fc9300f1e8",
+      "revision": "54f361ae3b0737fe154a87bbcc8b4060bf6e23563afc24128dca6c2c7b1190bd",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk-nvidia\\FederatedCoding\\docs\\de\\governance.md",
+      "path": "documents/1de9fe11d8ad-governance.md",
+      "originalContentHash": "5569e4846c5ac2e933e75484d91f8e0d76ac1bd70c412c6a0401f2fb090ece16"
+    },
+    {
+      "documentId": "33a2a4ed290a2a774d991a38b684d2fb302d30fb5c4fc0e9b0b54ce3f655ea8b",
+      "revision": "e75316cd4a6174546945fc666a739419f77cd395b2cb94b1256851684cfcf869",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk-nvidia\\FederatedCoding\\docs\\de\\sizing.md",
+      "path": "documents/33a2a4ed290a-sizing.md",
+      "originalContentHash": "7d90a3118422a0253bf5df56253614b736147cfae15567b1ab562ddc7410c938"
+    },
+    {
+      "documentId": "28a7ef600586fc12767b677e2b8240ba1686c40c288b8956aee25574e12922a8",
+      "revision": "ecef935e0be09760b655ae8ec18d9b183398aeea23e1e8e761c2fe256363096f",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk-nvidia\\FederatedCoding\\docs\\de\\toolchain.md",
+      "path": "documents/28a7ef600586-toolchain.md",
+      "originalContentHash": "54ef1b2c51afdfe9d1082edd868c70c34dbe43a9d66db30a6c1746644744116d"
+    },
+    {
+      "documentId": "ff3d770745d8ae9866ab22f9900d4e8d6f44bbcba3fb906d60cfbec52da5f449",
+      "revision": "1b66822954a8d48103d188638bf850cab97ff398e1fa89df5bd77de2dcb7e3a8",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk-nvidia\\FederatedCoding\\docs\\de\\workflow.md",
+      "path": "documents/ff3d770745d8-workflow.md",
+      "originalContentHash": "f787b33fab9958b39ddd961bc4924053b61eca66ffb72b3dfc5bdc9a0ca3745d"
+    },
+    {
+      "documentId": "7ac24fc11722fff35d7f8771ac4417fa0ea28118a3ff9a472c347e6509a176ff",
+      "revision": "6c4294861001ec4d4193ff8949468548dc6e0587100f8543238136667b919d34",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk-nvidia\\FederatedCoding\\docs\\en\\architecture.md",
+      "path": "documents/7ac24fc11722-architecture.md",
+      "originalContentHash": "f0dbb3056b9ca6e52c2686b7ba5bfbc87ebdffb5e3e8eba829e0934328ca517d"
+    },
+    {
+      "documentId": "c6985ecbf2d0d8e56bdf00b1fd8fbbec9b9ae1442e994fb81cb9197515e6d909",
+      "revision": "a0d50d55923b240b55a4f7b32165dfac769ce4e776f160690c218112135c2dad",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk-nvidia\\FederatedCoding\\docs\\en\\deployment.md",
+      "path": "documents/c6985ecbf2d0-deployment.md",
+      "originalContentHash": "5822360b94cb71a0c853a336f96fdaf289ae5f3851ed03f32cf4024c12e63f9d"
+    },
+    {
+      "documentId": "bb982cb04ac3eef371bd5d830526beaee96e46181977017bb76e57ba84bff3d5",
+      "revision": "4390bf9969fead6e262091ebc218f468c515dca9bdfd9d01e12b2fff4eb32caa",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk-nvidia\\FederatedCoding\\docs\\en\\governance.md",
+      "path": "documents/bb982cb04ac3-governance.md",
+      "originalContentHash": "ffc8241858a0e8299f7edd5b52f93149235085c028aa68aeb05aba1d10eba5d1"
+    },
+    {
+      "documentId": "ad51470ccb521a78f34fc7ff37f310849ca8969f267b31d9a19e2f1173a99688",
+      "revision": "51109fb6f0aee157b2aeebd6e6972130bab2a3c445b20c898c54e6ad2102f564",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk-nvidia\\FederatedCoding\\docs\\en\\sizing.md",
+      "path": "documents/ad51470ccb52-sizing.md",
+      "originalContentHash": "921eca2fe1086cbdf77329f38b691d41b46b5957bbdb83661a0a7cc315eab100"
+    },
+    {
+      "documentId": "1501f1599580243d75c52ab5a5ba0e45b6e495396724ee72eb9a7c911401240a",
+      "revision": "f027f2b72ebe1286f8e149bad1ea9de3c1673902005f5e0ca837b5b182ca063a",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk-nvidia\\FederatedCoding\\docs\\en\\toolchain.md",
+      "path": "documents/1501f1599580-toolchain.md",
+      "originalContentHash": "906de6fa459c9de78935fe75063385782853c72607033d735a3392936ed1ff49"
+    },
+    {
+      "documentId": "5c78b2963cc6653d3a74ff521ae94c8a285895e2b5f611783865b529180b1de0",
+      "revision": "7caa972daa75ed1726bfa64905acc10e0dd254351dec7dd781e90f1be8ca5e22",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk-nvidia\\FederatedCoding\\docs\\en\\workflow.md",
+      "path": "documents/5c78b2963cc6-workflow.md",
+      "originalContentHash": "f34fcf5de3e3812692d03663001c70287ac22400e3d4ea0022a2862a992c7182"
+    },
+    {
+      "documentId": "717dfa33498a1d5dc6c7da2e1c071d9f5cf4b0e0b638e501258baaddd10bfb74",
+      "revision": "a3e37960ee42184c0a6e00873a4f7739f9d602aaa66bb640890c07e284b13e99",
+      "generation": 1,
+      "kind": "startup-anchor",
+      "name": "D:\\srv\\github\\ofunk-nvidia\\FederatedCoding\\instructions.ttl",
+      "path": "documents/717dfa33498a-instructions.ttl",
+      "originalContentHash": "6a1758f59c10987598168909f009b4527f511e050437ead5607b0e34d33fd084",
+      "historicalSource": true
+    },
+    {
+      "documentId": "3e758c639347b8ae035c50e1d88b0b42fc6c89c9ec92f5aa704ae7c2c7b6f08d",
+      "revision": "eab1bc7932883811a80d5c5dd5952462db388d24296366ba74f4f5f7648009c5",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk-nvidia\\FederatedCoding\\OPEN_SOURCE_BASELINE.md",
+      "path": "documents/3e758c639347-OPEN_SOURCE_BASELINE.md",
+      "originalContentHash": "15d07241b2ff843c99a525d875089f534fc8ae7edbc55f84dd1c6ce955af79da"
+    },
+    {
+      "documentId": "ab61f439b20118297f052a8e2bf99356324e8dad25d64f901ba255e52f9e5c5c",
+      "revision": "4fb903123fc22fe7bed14503dce4fa3f5ea271ff861404295b963cbf3fa53486",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk-nvidia\\FederatedCoding\\PUBLICATION_POLICY.md",
+      "path": "documents/ab61f439b201-PUBLICATION_POLICY.md",
+      "originalContentHash": "2fd626030311e29d3902e34399452e8ff51be3bc0c1dffcbab7c1ef4433c9357"
+    },
+    {
+      "documentId": "de2b9bc75ec3012fc6b8e0ff03511339875183b5192284f5083771b4a49ebebd",
+      "revision": "99da7324a9742f8b150729559951b3284d25bc5c0b09a96dead8a5afe4ac44d4",
+      "generation": 1,
+      "kind": "project-rdf",
+      "name": "D:\\srv\\github\\ofunk-nvidia\\FederatedCoding\\rdf\\knowledge.ttl",
+      "path": "documents/de2b9bc75ec3-knowledge.ttl",
+      "originalContentHash": "1235ee605d667fee9fc1073ec9a67111fea9685d76273dcbdf4c7eb1e3f6fd45",
+      "historicalSource": true
+    },
+    {
+      "documentId": "66e4495fb2ef91e5445d63bb8f5144a4d13d6d471c2d1ee83123980d09ff2742",
+      "revision": "daad269b0af4fe61b82137141a0a32b6a9121ab76cfdafde4012c7dd4b611eff",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk-nvidia\\FederatedCoding\\rdf\\README.md",
+      "path": "documents/66e4495fb2ef-README.md",
+      "originalContentHash": "a2ae3103fe3ad975350c95c7e0cc676488b7275825f1f13c732cfbf2e3e94ba5"
+    },
+    {
+      "documentId": "a2c3e6b77607f01f7d0bff3a36648bf0b27bc658980fc5e8651c4da699113e64",
+      "revision": "6bbf69c89e3d704f317d00f01bf388d637925216e02b02a263f7aba78c18644f",
+      "generation": 1,
+      "kind": "project-shapes",
+      "name": "D:\\srv\\github\\ofunk-nvidia\\FederatedCoding\\rdf\\shapes.ttl",
+      "path": "documents/a2c3e6b77607-shapes.ttl",
+      "originalContentHash": "722749660a79c434ae71e8a17a2e5b7e7f7c0276a15fb4a4d4eb96e3c7c6111b",
+      "historicalSource": true
+    },
+    {
+      "documentId": "92e835b7f5631d3e79639dd0828cab0dd80492fd11692c19b78776c7a0a7adfb",
+      "revision": "e39da056a6ae563e19e0c601cfd8c889cd687e650347a1eab2426db6491521eb",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk-nvidia\\FederatedCoding\\README.md",
+      "path": "documents/92e835b7f563-README.md",
+      "originalContentHash": "dd757a1de418245a09e9e21c4a30d96fa7f85899cd1e1789b85d17ea13c4a152"
+    },
+    {
+      "documentId": "4cd2a3dbfa415e8129fedf7662aac3e48d4e3b0d6ce16ee81128fa98d0041e25",
+      "revision": "c70a8e2eb9a5fab9b9f21e387d7acb16f9b02928aec2564caf9c731d9ad0a517",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk-nvidia\\FederatedCoding\\SECURITY.md",
+      "path": "documents/4cd2a3dbfa41-SECURITY.md",
+      "originalContentHash": "9ee185d87ee2aaa4fe0086e82da77d4d763d43281664692865a67c9f50941264"
+    },
+    {
+      "documentId": "9938b0b3d2fd265662d5de1c93710ce3255fe0b82a770f4fec1c9f51d074977f",
+      "revision": "e2d8349aaae57ea2de7075f65dd75d52de27d885876d9154ee95822b66f890f6",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk-nvidia\\FederatedCoding\\THIRD_PARTY_NOTICES.md",
+      "path": "documents/9938b0b3d2fd-THIRD_PARTY_NOTICES.md",
+      "originalContentHash": "3f5930956837019e6e2252c6666648f6e5bb2adac96b08e3289fb5f56aa06857"
+    }
+  ],
+  "rules": [
+    {
+      "id": "project-rule-1",
+      "label": "project-rule-1",
+      "path": "rules/project-rule-1.md",
+      "scope": "local-project",
+      "status": "core",
+      "order": 1,
+      "skill": null
+    },
+    {
+      "id": "project-rule-10",
+      "label": "project-rule-10",
+      "path": "rules/project-rule-10.md",
+      "scope": "local-project",
+      "status": "core",
+      "order": 10,
+      "skill": null,
+      "storageMigration": true
+    },
+    {
+      "id": "project-rule-2",
+      "label": "project-rule-2",
+      "path": "rules/project-rule-2.md",
+      "scope": "local-project",
+      "status": "core",
+      "order": 2,
+      "skill": null
+    },
+    {
+      "id": "project-rule-3",
+      "label": "project-rule-3",
+      "path": "rules/project-rule-3.md",
+      "scope": "local-project",
+      "status": "core",
+      "order": 3,
+      "skill": null
+    },
+    {
+      "id": "project-rule-4",
+      "label": "project-rule-4",
+      "path": "rules/project-rule-4.md",
+      "scope": "local-project",
+      "status": "core",
+      "order": 4,
+      "skill": null
+    },
+    {
+      "id": "project-rule-5",
+      "label": "project-rule-5",
+      "path": "rules/project-rule-5.md",
+      "scope": "local-project",
+      "status": "core",
+      "order": 5,
+      "skill": null
+    },
+    {
+      "id": "project-rule-6",
+      "label": "project-rule-6",
+      "path": "rules/project-rule-6.md",
+      "scope": "local-project",
+      "status": "core",
+      "order": 6,
+      "skill": null
+    },
+    {
+      "id": "project-rule-7",
+      "label": "project-rule-7",
+      "path": "rules/project-rule-7.md",
+      "scope": "local-project",
+      "status": "core",
+      "order": 7,
+      "skill": null
+    },
+    {
+      "id": "project-rule-8",
+      "label": "project-rule-8",
+      "path": "rules/project-rule-8.md",
+      "scope": "local-project",
+      "status": "core",
+      "order": 8,
+      "skill": null
+    },
+    {
+      "id": "project-rule-9",
+      "label": "project-rule-9",
+      "path": "rules/project-rule-9.md",
+      "scope": "local-project",
+      "status": "core",
+      "order": 9,
+      "skill": null
+    }
+  ],
+  "skills": [
+    {
+      "id": "local-workflow",
+      "uri": "urn:local-project:github%2Fofunk-nvidia%2FFederatedCoding:skill:local-workflow",
+      "description": "Local project instructions and active documentation",
+      "tasks": [],
+      "pathPrefixes": []
+    }
+  ],
+  "originalScopes": [
+    "D:\\srv\\github\\ofunk-nvidia\\FederatedCoding"
+  ]
+}

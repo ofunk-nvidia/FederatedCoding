@@ -1,3 +1,18 @@
+<!-- project-context:ownership:2026-12-01 -->
+# Project context ownership
+
+Before substantive work, read [project-context/README.md](project-context/README.md)
+and its applicable project rules and imported agent guidance. Shared computer
+rules come from the local PC-Setup reader at
+`D:/srv/github/ofunk-nvidia/pc-setup/tools/rules.py`, using the actual absolute
+project path and verified Python environment. Retain Design8 delegation where
+applicable. Maintain project-specific content here, not in PC-Setup.
+
+This handoff replaces earlier Oracle/MCP storage and central-copy instructions
+only. Preserve all existing subject-matter, security, Work-only editing,
+review and publication requirements below. Drafts remain inactive.
+<!-- project-context:ownership:end -->
+
 # Agent instructions
 
 These instructions apply to the entire repository. They are deliberately kept outside the executive-facing `README.md`.
