@@ -1,0 +1,67 @@
+@prefix pc: <urn:pc-setup:vocab:> .
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+pc:RuleShape a sh:NodeShape ; sh:targetClass pc:Rule ; sh:nodeKind sh:IRI ;
+ sh:property [ sh:path pc:identifier ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:string ; sh:minLength 1 ] ;
+ sh:property [ sh:path pc:text ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:string ; sh:minLength 1 ] ;
+ sh:property [ sh:path pc:source ; sh:minCount 1 ; sh:class pc:Source ] ;
+ sh:property [ sh:path pc:scope ; sh:minCount 1 ; sh:maxCount 1 ; sh:class pc:Scope ] ;
+ sh:property [ sh:path pc:approvedBy ; sh:minCount 1 ; sh:maxCount 1 ; sh:class pc:ReviewDecision ] ;
+ sh:property [ sh:path pc:implementedBy ; sh:maxCount 1 ; sh:class pc:Skill ] ;
+ sh:property [ sh:path pc:mappingStatus ; sh:minCount 1 ; sh:maxCount 1 ; sh:in ( "core" "resolved" "open" ) ] ;
+ sh:sparql [ sh:message "Aufgelöste Auslagerung benötigt einen Skill; Kernregeln erhalten keine Auslagerungszuordnung."@de ;
+ sh:select """PREFIX pc: <urn:pc-setup:vocab:>
+ SELECT $this WHERE {
+ { $this pc:mappingStatus "resolved" . FILTER NOT EXISTS { $this pc:implementedBy ?s } }
+ UNION { $this pc:mappingStatus "core" ; pc:implementedBy ?s }
+ }""" ] .
+
+pc:SkillShape a sh:NodeShape ; sh:targetClass pc:Skill ; sh:nodeKind sh:IRI ;
+ sh:property [ sh:path pc:identifier ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:string ; sh:minLength 1 ] ;
+ sh:property [ sh:path rdfs:label ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:string ; sh:minLength 1 ] ;
+ sh:property [ sh:path pc:description ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:string ; sh:minLength 1 ] ;
+ sh:property [ sh:path pc:trigger ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:string ; sh:minLength 1 ] ;
+ sh:property [ sh:path pc:scope ; sh:minCount 1 ; sh:maxCount 1 ; sh:class pc:Scope ] ;
+ sh:property [ sh:path pc:source ; sh:minCount 1 ; sh:maxCount 1 ; sh:class pc:Source ] ;
+ sh:property [ sh:path pc:references ; sh:class pc:Source ] ;
+ sh:property [ sh:path pc:reusesRule ; sh:class pc:Rule ] .
+
+pc:SourceShape a sh:NodeShape ; sh:targetClass pc:Source ; sh:nodeKind sh:IRI ;
+ sh:property [ sh:path pc:path ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:string ; sh:pattern "^[^:]+$" ] ;
+ sh:property [ sh:path pc:sha256 ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:string ; sh:pattern "^[a-f0-9]{64}$" ] .
+
+pc:DecisionShape a sh:NodeShape ; sh:targetClass pc:ReviewDecision ; sh:nodeKind sh:IRI ;
+ sh:property [ sh:path pc:decision ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:string ; sh:minLength 1 ] ;
+ sh:property [ sh:path pc:ruleId ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:string ; sh:minLength 1 ] ;
+ sh:property [ sh:path pc:sequence ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:integer ] ;
+ sh:property [ sh:path pc:source ; sh:minCount 1 ; sh:maxCount 1 ; sh:class pc:Source ] .
+
+pc:ScopeShape a sh:NodeShape ; sh:targetClass pc:Scope ;
+ sh:property [ sh:path rdfs:label ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:string ] .
+
+pc:KnowledgeDocumentShape a sh:NodeShape ; sh:targetClass pc:KnowledgeDocument ;
+ sh:property [ sh:path pc:content ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:string ] ;
+ sh:property [ sh:path pc:mediaType ; sh:minCount 1 ; sh:maxCount 1 ; sh:in ( "text/markdown" "application/json" "application/toml" "text/plain" ) ] .
+
+pc:UniqueIdentifiers a sh:NodeShape ; sh:targetSubjectsOf pc:identifier ;
+ sh:sparql [ sh:message "Die ID ist bereits einer anderen Ressource zugeordnet."@de ; sh:select """
+ PREFIX pc: <urn:pc-setup:vocab:>
+ SELECT $this WHERE { $this pc:identifier ?id . ?other pc:identifier ?id . FILTER ($this != ?other) }
+ """ ] .
+
+pc:DraftShape a sh:NodeShape ; sh:targetClass pc:Draft ; sh:closed true ; sh:ignoredProperties ( rdf:type ) ;
+ sh:property [ sh:path pc:about ; sh:minCount 1 ; sh:maxCount 1 ; sh:or ( [ sh:class pc:Rule ] [ sh:class pc:Skill ] ) ] ;
+ sh:property [ sh:path pc:editorLabel ; sh:maxCount 1 ; sh:datatype xsd:string ; sh:maxLength 180 ] ;
+ sh:property [ sh:path pc:note ; sh:maxCount 1 ; sh:datatype xsd:string ; sh:maxLength 4000 ] ;
+ sh:property [ sh:path pc:proposedTrigger ; sh:maxCount 1 ; sh:datatype xsd:string ; sh:maxLength 1000 ] ;
+ sh:property [ sh:path pc:proposedSkill ; sh:maxCount 1 ; sh:class pc:Skill ] ;
+ sh:sparql [ sh:message "Eine vorgeschlagene Skill-Zuordnung gehört zu einer Regel; ein Auslöser zu einem Skill."@de ; sh:select """
+ PREFIX pc: <urn:pc-setup:vocab:>
+ PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+ SELECT $this WHERE {
+ { $this pc:about ?about ; pc:proposedSkill ?skill . FILTER NOT EXISTS { ?about a pc:Rule } }
+ UNION { $this pc:about ?about ; pc:proposedTrigger ?trigger . FILTER NOT EXISTS { ?about a pc:Skill } }
+ }""" ] .

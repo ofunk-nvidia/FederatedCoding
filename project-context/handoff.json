@@ -1,0 +1,1531 @@
+{
+  "date": "2026-12-01",
+  "originalScopes": [
+    "D:\\srv\\github\\ofunk-nvidia\\FederatedCoding"
+  ],
+  "scope": "D:\\srv\\github\\ofunk-nvidia\\FederatedCoding",
+  "files": [
+    {
+      "source": "projects/github-ofunk-nvidia-federatedcoding-cbc5a21a/documents/041568d4e053-AGENTS.md",
+      "target": "documents/041568d4e053-AGENTS.md",
+      "sha256": "97863c7a95bb55ce02ef2e306cb0c4e821a88074e95d5af230d398f4763b7060",
+      "bytes": 1119
+    },
+    {
+      "source": "projects/github-ofunk-nvidia-federatedcoding-cbc5a21a/documents/07a9f0ba32ee-OPEN_SOURCE_BASELINE.md",
+      "target": "documents/07a9f0ba32ee-OPEN_SOURCE_BASELINE.md",
+      "sha256": "46cfa3a705da0c1b6fe502051dc4a2dfada54fd7a9ecc0cdc5bd7e79b838383c",
+      "bytes": 2742
+    },
+    {
+      "source": "projects/github-ofunk-nvidia-federatedcoding-cbc5a21a/documents/07efe151a77e-CONTRIBUTING.md",
+      "target": "documents/07efe151a77e-CONTRIBUTING.md",
+      "sha256": "742d25e24a7f80d2d20c0f701f621f2ea3c5f10391075b3456e1095b58f22654",
+      "bytes": 2194,
+      "originalSha256": "bb041b783092b1a00e6ee63ae141af17b76fbc42ceb212688361a88853029036",
+      "linkRebasing": [
+        {
+          "from": "PUBLICATION_POLICY.md",
+          "to": "../../de/PUBLICATION_POLICY.md"
+        },
+        {
+          "from": "SECURITY.md",
+          "to": "../../de/SECURITY.md"
+        }
+      ]
+    },
+    {
+      "source": "projects/github-ofunk-nvidia-federatedcoding-cbc5a21a/documents/0a09178eaf0a-README.md",
+      "target": "documents/0a09178eaf0a-README.md",
+      "sha256": "5f21344d6e59c3ae7c0b23f5ad6be4ecc35bfa2f9f6ba8d16c9106ec1e24e2a7",
+      "bytes": 5625,
+      "originalSha256": "4b65504757fdca382982405af7dd938f4c076570244efc5161a34f1a7a49f63a",
+      "linkRebasing": [
+        {
+          "from": "README.md",
+          "to": "../../de/README.md"
+        },
+        {
+          "from": "../docs/de/architecture.md",
+          "to": "../../docs/de/architecture.md"
+        },
+        {
+          "from": "../docs/de/deployment.md",
+          "to": "../../docs/de/deployment.md"
+        },
+        {
+          "from": "../docs/de/sizing.md",
+          "to": "../../docs/de/sizing.md"
+        },
+        {
+          "from": "../docs/de/workflow.md",
+          "to": "../../docs/de/workflow.md"
+        },
+        {
+          "from": "../docs/de/toolchain.md",
+          "to": "../../docs/de/toolchain.md"
+        },
+        {
+          "from": "../docs/de/governance.md",
+          "to": "../../docs/de/governance.md"
+        },
+        {
+          "from": "../docs/de/architecture.md",
+          "to": "../../docs/de/architecture.md"
+        },
+        {
+          "from": "../docs/de/deployment.md",
+          "to": "../../docs/de/deployment.md"
+        },
+        {
+          "from": "../docs/de/sizing.md",
+          "to": "../../docs/de/sizing.md"
+        },
+        {
+          "from": "../docs/de/workflow.md",
+          "to": "../../docs/de/workflow.md"
+        },
+        {
+          "from": "../docs/de/toolchain.md",
+          "to": "../../docs/de/toolchain.md"
+        },
+        {
+          "from": "../docs/de/governance.md",
+          "to": "../../docs/de/governance.md"
+        }
+      ]
+    },
+    {
+      "source": "projects/github-ofunk-nvidia-federatedcoding-cbc5a21a/documents/1501f1599580-toolchain.md",
+      "target": "documents/1501f1599580-toolchain.md",
+      "sha256": "b2a2a4b20f321393c9d1b939c4b3ba903090ccb0acb0e531b74119021ee4cdbb",
+      "bytes": 1995,
+      "originalSha256": "906de6fa459c9de78935fe75063385782853c72607033d735a3392936ed1ff49",
+      "linkRebasing": [
+        {
+          "from": "architecture.md",
+          "to": "../../docs/en/architecture.md"
+        },
+        {
+          "from": "deployment.md",
+          "to": "../../docs/en/deployment.md"
+        },
+        {
+          "from": "sizing.md",
+          "to": "../../docs/en/sizing.md"
+        },
+        {
+          "from": "workflow.md",
+          "to": "../../docs/en/workflow.md"
+        },
+        {
+          "from": "toolchain.md",
+          "to": "../../docs/en/toolchain.md"
+        },
+        {
+          "from": "governance.md",
+          "to": "../../docs/en/governance.md"
+        },
+        {
+          "from": "../de/toolchain.md",
+          "to": "../../docs/de/toolchain.md"
+        }
+      ]
+    },
+    {
+      "source": "projects/github-ofunk-nvidia-federatedcoding-cbc5a21a/documents/1de9fe11d8ad-governance.md",
+      "target": "documents/1de9fe11d8ad-governance.md",
+      "sha256": "9b0abb486c27ab319cfc62d9dbb1b08c265bd21c2d9e8132015ba82236987507",
+      "bytes": 2618,
+      "originalSha256": "5569e4846c5ac2e933e75484d91f8e0d76ac1bd70c412c6a0401f2fb090ece16",
+      "linkRebasing": [
+        {
+          "from": "architecture.md",
+          "to": "../../docs/de/architecture.md"
+        },
+        {
+          "from": "deployment.md",
+          "to": "../../docs/de/deployment.md"
+        },
+        {
+          "from": "sizing.md",
+          "to": "../../docs/de/sizing.md"
+        },
+        {
+          "from": "workflow.md",
+          "to": "../../docs/de/workflow.md"
+        },
+        {
+          "from": "toolchain.md",
+          "to": "../../docs/de/toolchain.md"
+        },
+        {
+          "from": "governance.md",
+          "to": "../../docs/de/governance.md"
+        },
+        {
+          "from": "../en/governance.md",
+          "to": "../../docs/en/governance.md"
+        }
+      ]
+    },
+    {
+      "source": "projects/github-ofunk-nvidia-federatedcoding-cbc5a21a/documents/1fc5f4d0c23b-SECURITY.md",
+      "target": "documents/1fc5f4d0c23b-SECURITY.md",
+      "sha256": "61d4b2f0f9fba094e94b08854c7a434258fc37891a95a66deacd2d29517111f1",
+      "bytes": 3012,
+      "originalSha256": "89071beed325a2d35cf63bf6f1ee6f36f24b171c22c4f489c2aaa5415a04142b",
+      "linkRebasing": [
+        {
+          "from": "README.md",
+          "to": "../../de/README.md"
+        },
+        {
+          "from": "../docs/de/architecture.md",
+          "to": "../../docs/de/architecture.md"
+        },
+        {
+          "from": "../docs/de/deployment.md",
+          "to": "../../docs/de/deployment.md"
+        },
+        {
+          "from": "../docs/de/workflow.md",
+          "to": "../../docs/de/workflow.md"
+        },
+        {
+          "from": "../docs/de/toolchain.md",
+          "to": "../../docs/de/toolchain.md"
+        },
+        {
+          "from": "../docs/de/governance.md",
+          "to": "../../docs/de/governance.md"
+        },
+        {
+          "from": "../SECURITY.md",
+          "to": "../../SECURITY.md"
+        }
+      ]
+    },
+    {
+      "source": "projects/github-ofunk-nvidia-federatedcoding-cbc5a21a/documents/28a7ef600586-toolchain.md",
+      "target": "documents/28a7ef600586-toolchain.md",
+      "sha256": "15ec0a68e9484238bbf53fadaf68de07ad69bb69c7596c8af752e11596edd5ea",
+      "bytes": 2092,
+      "originalSha256": "54ef1b2c51afdfe9d1082edd868c70c34dbe43a9d66db30a6c1746644744116d",
+      "linkRebasing": [
+        {
+          "from": "architecture.md",
+          "to": "../../docs/de/architecture.md"
+        },
+        {
+          "from": "deployment.md",
+          "to": "../../docs/de/deployment.md"
+        },
+        {
+          "from": "sizing.md",
+          "to": "../../docs/de/sizing.md"
+        },
+        {
+          "from": "workflow.md",
+          "to": "../../docs/de/workflow.md"
+        },
+        {
+          "from": "toolchain.md",
+          "to": "../../docs/de/toolchain.md"
+        },
+        {
+          "from": "governance.md",
+          "to": "../../docs/de/governance.md"
+        },
+        {
+          "from": "../en/toolchain.md",
+          "to": "../../docs/en/toolchain.md"
+        }
+      ]
+    },
+    {
+      "source": "projects/github-ofunk-nvidia-federatedcoding-cbc5a21a/documents/33a2a4ed290a-sizing.md",
+      "target": "documents/33a2a4ed290a-sizing.md",
+      "sha256": "36e98ff02ef168bad208ec75bd7029d9f513a129910396679d46aa4b99b3a2e7",
+      "bytes": 9143,
+      "originalSha256": "7d90a3118422a0253bf5df56253614b736147cfae15567b1ab562ddc7410c938",
+      "linkRebasing": [
+        {
+          "from": "architecture.md",
+          "to": "../../docs/de/architecture.md"
+        },
+        {
+          "from": "deployment.md",
+          "to": "../../docs/de/deployment.md"
+        },
+        {
+          "from": "sizing.md",
+          "to": "../../docs/de/sizing.md"
+        },
+        {
+          "from": "workflow.md",
+          "to": "../../docs/de/workflow.md"
+        },
+        {
+          "from": "toolchain.md",
+          "to": "../../docs/de/toolchain.md"
+        },
+        {
+          "from": "governance.md",
+          "to": "../../docs/de/governance.md"
+        },
+        {
+          "from": "../en/sizing.md",
+          "to": "../../docs/en/sizing.md"
+        }
+      ]
+    },
+    {
+      "source": "projects/github-ofunk-nvidia-federatedcoding-cbc5a21a/documents/3e758c639347-OPEN_SOURCE_BASELINE.md",
+      "target": "documents/3e758c639347-OPEN_SOURCE_BASELINE.md",
+      "sha256": "15d07241b2ff843c99a525d875089f534fc8ae7edbc55f84dd1c6ce955af79da",
+      "bytes": 2558
+    },
+    {
+      "source": "projects/github-ofunk-nvidia-federatedcoding-cbc5a21a/documents/4cd2a3dbfa41-SECURITY.md",
+      "target": "documents/4cd2a3dbfa41-SECURITY.md",
+      "sha256": "0431a23b762068416408d7811dd4332d924170142c3e01b4eb8de90ef0f0bf20",
+      "bytes": 2701,
+      "originalSha256": "9ee185d87ee2aaa4fe0086e82da77d4d763d43281664692865a67c9f50941264",
+      "linkRebasing": [
+        {
+          "from": "README.md",
+          "to": "../../README.md"
+        },
+        {
+          "from": "docs/en/architecture.md",
+          "to": "../../docs/en/architecture.md"
+        },
+        {
+          "from": "docs/en/deployment.md",
+          "to": "../../docs/en/deployment.md"
+        },
+        {
+          "from": "docs/en/workflow.md",
+          "to": "../../docs/en/workflow.md"
+        },
+        {
+          "from": "docs/en/toolchain.md",
+          "to": "../../docs/en/toolchain.md"
+        },
+        {
+          "from": "docs/en/governance.md",
+          "to": "../../docs/en/governance.md"
+        },
+        {
+          "from": "de/SECURITY.md",
+          "to": "../../de/SECURITY.md"
+        }
+      ]
+    },
+    {
+      "source": "projects/github-ofunk-nvidia-federatedcoding-cbc5a21a/documents/5c78b2963cc6-workflow.md",
+      "target": "documents/5c78b2963cc6-workflow.md",
+      "sha256": "f4141cd5e97590bc8cd33eedfd49c90e608c93a3ef22a2a3376f0fd033aa48c1",
+      "bytes": 2396,
+      "originalSha256": "f34fcf5de3e3812692d03663001c70287ac22400e3d4ea0022a2862a992c7182",
+      "linkRebasing": [
+        {
+          "from": "architecture.md",
+          "to": "../../docs/en/architecture.md"
+        },
+        {
+          "from": "deployment.md",
+          "to": "../../docs/en/deployment.md"
+        },
+        {
+          "from": "sizing.md",
+          "to": "../../docs/en/sizing.md"
+        },
+        {
+          "from": "workflow.md",
+          "to": "../../docs/en/workflow.md"
+        },
+        {
+          "from": "toolchain.md",
+          "to": "../../docs/en/toolchain.md"
+        },
+        {
+          "from": "governance.md",
+          "to": "../../docs/en/governance.md"
+        },
+        {
+          "from": "../de/workflow.md",
+          "to": "../../docs/de/workflow.md"
+        },
+        {
+          "from": "sizing.md",
+          "to": "../../docs/en/sizing.md"
+        }
+      ]
+    },
+    {
+      "source": "projects/github-ofunk-nvidia-federatedcoding-cbc5a21a/documents/66e4495fb2ef-README.md",
+      "target": "documents/66e4495fb2ef-README.md",
+      "sha256": "2cd902894cb94e3a5e43c7189d6c7852b83ca6f429d29899ce63b4006967cdd5",
+      "bytes": 1122,
+      "originalSha256": "a2ae3103fe3ad975350c95c7e0cc676488b7275825f1f13c732cfbf2e3e94ba5",
+      "linkRebasing": [
+        {
+          "from": "knowledge.ttl",
+          "to": "de2b9bc75ec3-knowledge.ttl"
+        },
+        {
+          "from": "output-paths.json",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "migration-baseline.json",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "project.json",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        }
+      ]
+    },
+    {
+      "source": "projects/github-ofunk-nvidia-federatedcoding-cbc5a21a/documents/717dfa33498a-instructions.ttl",
+      "target": "documents/717dfa33498a-instructions.ttl",
+      "sha256": "6a1758f59c10987598168909f009b4527f511e050437ead5607b0e34d33fd084",
+      "bytes": 2207
+    },
+    {
+      "source": "projects/github-ofunk-nvidia-federatedcoding-cbc5a21a/documents/7ac24fc11722-architecture.md",
+      "target": "documents/7ac24fc11722-architecture.md",
+      "sha256": "78c9ee27e1086c9cd990d8ec141f1c137531fafa9772f53cbd97deb026581c32",
+      "bytes": 8316,
+      "originalSha256": "f0dbb3056b9ca6e52c2686b7ba5bfbc87ebdffb5e3e8eba829e0934328ca517d",
+      "linkRebasing": [
+        {
+          "from": "architecture.md",
+          "to": "../../docs/en/architecture.md"
+        },
+        {
+          "from": "deployment.md",
+          "to": "../../docs/en/deployment.md"
+        },
+        {
+          "from": "sizing.md",
+          "to": "../../docs/en/sizing.md"
+        },
+        {
+          "from": "workflow.md",
+          "to": "../../docs/en/workflow.md"
+        },
+        {
+          "from": "toolchain.md",
+          "to": "../../docs/en/toolchain.md"
+        },
+        {
+          "from": "governance.md",
+          "to": "../../docs/en/governance.md"
+        },
+        {
+          "from": "../de/architecture.md",
+          "to": "../../docs/de/architecture.md"
+        }
+      ]
+    },
+    {
+      "source": "projects/github-ofunk-nvidia-federatedcoding-cbc5a21a/documents/92e835b7f563-README.md",
+      "target": "documents/92e835b7f563-README.md",
+      "sha256": "6ec70ae3e54658bd3960fea5b3141ad98a05edc535e2207438ea53ce806f8a92",
+      "bytes": 5151,
+      "originalSha256": "dd757a1de418245a09e9e21c4a30d96fa7f85899cd1e1789b85d17ea13c4a152",
+      "linkRebasing": [
+        {
+          "from": "README.md",
+          "to": "../../README.md"
+        },
+        {
+          "from": "docs/en/architecture.md",
+          "to": "../../docs/en/architecture.md"
+        },
+        {
+          "from": "docs/en/deployment.md",
+          "to": "../../docs/en/deployment.md"
+        },
+        {
+          "from": "docs/en/sizing.md",
+          "to": "../../docs/en/sizing.md"
+        },
+        {
+          "from": "docs/en/workflow.md",
+          "to": "../../docs/en/workflow.md"
+        },
+        {
+          "from": "docs/en/toolchain.md",
+          "to": "../../docs/en/toolchain.md"
+        },
+        {
+          "from": "docs/en/governance.md",
+          "to": "../../docs/en/governance.md"
+        },
+        {
+          "from": "de/README.md",
+          "to": "../../de/README.md"
+        },
+        {
+          "from": "docs/en/architecture.md",
+          "to": "../../docs/en/architecture.md"
+        },
+        {
+          "from": "docs/en/deployment.md",
+          "to": "../../docs/en/deployment.md"
+        },
+        {
+          "from": "docs/en/sizing.md",
+          "to": "../../docs/en/sizing.md"
+        },
+        {
+          "from": "docs/en/workflow.md",
+          "to": "../../docs/en/workflow.md"
+        },
+        {
+          "from": "docs/en/toolchain.md",
+          "to": "../../docs/en/toolchain.md"
+        },
+        {
+          "from": "docs/en/governance.md",
+          "to": "../../docs/en/governance.md"
+        },
+        {
+          "from": "AGENTS.md",
+          "to": "../../AGENTS.md"
+        },
+        {
+          "from": "PUBLICATION_POLICY.md",
+          "to": "../../PUBLICATION_POLICY.md"
+        },
+        {
+          "from": "CONTRIBUTING.md",
+          "to": "../../CONTRIBUTING.md"
+        }
+      ]
+    },
+    {
+      "source": "projects/github-ofunk-nvidia-federatedcoding-cbc5a21a/documents/9938b0b3d2fd-THIRD_PARTY_NOTICES.md",
+      "target": "documents/9938b0b3d2fd-THIRD_PARTY_NOTICES.md",
+      "sha256": "d222e557cfe25b3d3de95e148bea0110b4b13e4bd32a292e53009fb279a2398d",
+      "bytes": 1172
+    },
+    {
+      "source": "projects/github-ofunk-nvidia-federatedcoding-cbc5a21a/documents/a2c3e6b77607-shapes.ttl",
+      "target": "documents/a2c3e6b77607-shapes.ttl",
+      "sha256": "c3cf6f30196503b1d6d00e20af3d0e61bfb26f9f54d5c979328b2e777838ea4a",
+      "bytes": 4899
+    },
+    {
+      "source": "projects/github-ofunk-nvidia-federatedcoding-cbc5a21a/documents/ab61f439b201-PUBLICATION_POLICY.md",
+      "target": "documents/ab61f439b201-PUBLICATION_POLICY.md",
+      "sha256": "2fd626030311e29d3902e34399452e8ff51be3bc0c1dffcbab7c1ef4433c9357",
+      "bytes": 5889
+    },
+    {
+      "source": "projects/github-ofunk-nvidia-federatedcoding-cbc5a21a/documents/ad51470ccb52-sizing.md",
+      "target": "documents/ad51470ccb52-sizing.md",
+      "sha256": "d0639daf41eada5565b5f769ed8d22eb192133ae9220e96e858e667a84f808cb",
+      "bytes": 8529,
+      "originalSha256": "921eca2fe1086cbdf77329f38b691d41b46b5957bbdb83661a0a7cc315eab100",
+      "linkRebasing": [
+        {
+          "from": "architecture.md",
+          "to": "../../docs/en/architecture.md"
+        },
+        {
+          "from": "deployment.md",
+          "to": "../../docs/en/deployment.md"
+        },
+        {
+          "from": "sizing.md",
+          "to": "../../docs/en/sizing.md"
+        },
+        {
+          "from": "workflow.md",
+          "to": "../../docs/en/workflow.md"
+        },
+        {
+          "from": "toolchain.md",
+          "to": "../../docs/en/toolchain.md"
+        },
+        {
+          "from": "governance.md",
+          "to": "../../docs/en/governance.md"
+        },
+        {
+          "from": "../de/sizing.md",
+          "to": "../../docs/de/sizing.md"
+        }
+      ]
+    },
+    {
+      "source": "projects/github-ofunk-nvidia-federatedcoding-cbc5a21a/documents/b7fc50ce0983-THIRD_PARTY_NOTICES.md",
+      "target": "documents/b7fc50ce0983-THIRD_PARTY_NOTICES.md",
+      "sha256": "b2abab7ad1273c6301a4ec4fb651cb999c0f0b9c1632e551109798908080145e",
+      "bytes": 1395
+    },
+    {
+      "source": "projects/github-ofunk-nvidia-federatedcoding-cbc5a21a/documents/bb982cb04ac3-governance.md",
+      "target": "documents/bb982cb04ac3-governance.md",
+      "sha256": "c7c3b61891fc8772941049d743b44d09e15f426ce5d2a8c413ad116fadcfb9ba",
+      "bytes": 2398,
+      "originalSha256": "ffc8241858a0e8299f7edd5b52f93149235085c028aa68aeb05aba1d10eba5d1",
+      "linkRebasing": [
+        {
+          "from": "architecture.md",
+          "to": "../../docs/en/architecture.md"
+        },
+        {
+          "from": "deployment.md",
+          "to": "../../docs/en/deployment.md"
+        },
+        {
+          "from": "sizing.md",
+          "to": "../../docs/en/sizing.md"
+        },
+        {
+          "from": "workflow.md",
+          "to": "../../docs/en/workflow.md"
+        },
+        {
+          "from": "toolchain.md",
+          "to": "../../docs/en/toolchain.md"
+        },
+        {
+          "from": "governance.md",
+          "to": "../../docs/en/governance.md"
+        },
+        {
+          "from": "../de/governance.md",
+          "to": "../../docs/de/governance.md"
+        }
+      ]
+    },
+    {
+      "source": "projects/github-ofunk-nvidia-federatedcoding-cbc5a21a/documents/bef432c1457f-PUBLICATION_POLICY.md",
+      "target": "documents/bef432c1457f-PUBLICATION_POLICY.md",
+      "sha256": "b720ec8758b2aa805692c9d6cdce7e3098303a668e80324e1ac800aa86f29e53",
+      "bytes": 6361
+    },
+    {
+      "source": "projects/github-ofunk-nvidia-federatedcoding-cbc5a21a/documents/c6985ecbf2d0-deployment.md",
+      "target": "documents/c6985ecbf2d0-deployment.md",
+      "sha256": "665caf09285876606a881948016f3074fe01dc677b0fa2ff3d87da0d04e1d91a",
+      "bytes": 14646,
+      "originalSha256": "5822360b94cb71a0c853a336f96fdaf289ae5f3851ed03f32cf4024c12e63f9d",
+      "linkRebasing": [
+        {
+          "from": "architecture.md",
+          "to": "../../docs/en/architecture.md"
+        },
+        {
+          "from": "deployment.md",
+          "to": "../../docs/en/deployment.md"
+        },
+        {
+          "from": "sizing.md",
+          "to": "../../docs/en/sizing.md"
+        },
+        {
+          "from": "workflow.md",
+          "to": "../../docs/en/workflow.md"
+        },
+        {
+          "from": "toolchain.md",
+          "to": "../../docs/en/toolchain.md"
+        },
+        {
+          "from": "governance.md",
+          "to": "../../docs/en/governance.md"
+        },
+        {
+          "from": "../de/deployment.md",
+          "to": "../../docs/de/deployment.md"
+        },
+        {
+          "from": "sizing.md",
+          "to": "../../docs/en/sizing.md"
+        }
+      ]
+    },
+    {
+      "source": "projects/github-ofunk-nvidia-federatedcoding-cbc5a21a/documents/ccc478ea9d1a-CONTRIBUTING.md",
+      "target": "documents/ccc478ea9d1a-CONTRIBUTING.md",
+      "sha256": "2d31353a47cba267415da78eda02d2cdbfc1709392cbf38baa534b4c55f3de9c",
+      "bytes": 3107,
+      "originalSha256": "1858751b238f5241d7b499bc368f7723ef7175102bfbfdf6342f2e2102b6e45e",
+      "linkRebasing": [
+        {
+          "from": "PUBLICATION_POLICY.md",
+          "to": "../../PUBLICATION_POLICY.md"
+        },
+        {
+          "from": "SECURITY.md",
+          "to": "../../SECURITY.md"
+        }
+      ]
+    },
+    {
+      "source": "projects/github-ofunk-nvidia-federatedcoding-cbc5a21a/documents/d3817def7474-architecture.md",
+      "target": "documents/d3817def7474-architecture.md",
+      "sha256": "e1e0f967b02c39c9694daa6c840c01e7d3a98be613f8a272c8572dab71029a81",
+      "bytes": 8939,
+      "originalSha256": "6b45933e8b4dc1bce65125ca879c95f23163bdf5b3d61766078c8689113f5a87",
+      "linkRebasing": [
+        {
+          "from": "architecture.md",
+          "to": "../../docs/de/architecture.md"
+        },
+        {
+          "from": "deployment.md",
+          "to": "../../docs/de/deployment.md"
+        },
+        {
+          "from": "sizing.md",
+          "to": "../../docs/de/sizing.md"
+        },
+        {
+          "from": "workflow.md",
+          "to": "../../docs/de/workflow.md"
+        },
+        {
+          "from": "toolchain.md",
+          "to": "../../docs/de/toolchain.md"
+        },
+        {
+          "from": "governance.md",
+          "to": "../../docs/de/governance.md"
+        },
+        {
+          "from": "../en/architecture.md",
+          "to": "../../docs/en/architecture.md"
+        }
+      ]
+    },
+    {
+      "source": "projects/github-ofunk-nvidia-federatedcoding-cbc5a21a/documents/de2b9bc75ec3-knowledge.ttl",
+      "target": "documents/de2b9bc75ec3-knowledge.ttl",
+      "sha256": "127015274085b3d1326ba9b2a258fe7112b10005d8e86068544c9a74346bca12",
+      "bytes": 145601,
+      "originalSha256": "dd0d9a529a68682f4328e97cc09f5756343a6b6ca7829fa02b6ac4abf82b026e",
+      "linkRebasing": [
+        {
+          "from": "PUBLICATION_POLICY.md",
+          "to": "../../PUBLICATION_POLICY.md"
+        },
+        {
+          "from": "SECURITY.md",
+          "to": "../../SECURITY.md"
+        },
+        {
+          "from": "README.md",
+          "to": "../../README.md"
+        },
+        {
+          "from": "docs/en/architecture.md",
+          "to": "../../docs/en/architecture.md"
+        },
+        {
+          "from": "docs/en/deployment.md",
+          "to": "../../docs/en/deployment.md"
+        },
+        {
+          "from": "docs/en/sizing.md",
+          "to": "../../docs/en/sizing.md"
+        },
+        {
+          "from": "docs/en/workflow.md",
+          "to": "../../docs/en/workflow.md"
+        },
+        {
+          "from": "docs/en/toolchain.md",
+          "to": "../../docs/en/toolchain.md"
+        },
+        {
+          "from": "docs/en/governance.md",
+          "to": "../../docs/en/governance.md"
+        },
+        {
+          "from": "de/README.md",
+          "to": "../../de/README.md"
+        },
+        {
+          "from": "docs/en/architecture.md",
+          "to": "../../docs/en/architecture.md"
+        },
+        {
+          "from": "docs/en/deployment.md",
+          "to": "../../docs/en/deployment.md"
+        },
+        {
+          "from": "docs/en/sizing.md",
+          "to": "../../docs/en/sizing.md"
+        },
+        {
+          "from": "docs/en/workflow.md",
+          "to": "../../docs/en/workflow.md"
+        },
+        {
+          "from": "docs/en/toolchain.md",
+          "to": "../../docs/en/toolchain.md"
+        },
+        {
+          "from": "docs/en/governance.md",
+          "to": "../../docs/en/governance.md"
+        },
+        {
+          "from": "AGENTS.md",
+          "to": "../../AGENTS.md"
+        },
+        {
+          "from": "PUBLICATION_POLICY.md",
+          "to": "../../PUBLICATION_POLICY.md"
+        },
+        {
+          "from": "CONTRIBUTING.md",
+          "to": "../../CONTRIBUTING.md"
+        },
+        {
+          "from": "README.md",
+          "to": "../../README.md"
+        },
+        {
+          "from": "docs/en/architecture.md",
+          "to": "../../docs/en/architecture.md"
+        },
+        {
+          "from": "docs/en/deployment.md",
+          "to": "../../docs/en/deployment.md"
+        },
+        {
+          "from": "docs/en/workflow.md",
+          "to": "../../docs/en/workflow.md"
+        },
+        {
+          "from": "docs/en/toolchain.md",
+          "to": "../../docs/en/toolchain.md"
+        },
+        {
+          "from": "docs/en/governance.md",
+          "to": "../../docs/en/governance.md"
+        },
+        {
+          "from": "de/SECURITY.md",
+          "to": "../../de/SECURITY.md"
+        },
+        {
+          "from": "PUBLICATION_POLICY.md",
+          "to": "../../PUBLICATION_POLICY.md"
+        },
+        {
+          "from": "SECURITY.md",
+          "to": "../../SECURITY.md"
+        },
+        {
+          "from": "README.md",
+          "to": "../../README.md"
+        },
+        {
+          "from": "../docs/de/architecture.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../docs/de/deployment.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../docs/de/sizing.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../docs/de/workflow.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../docs/de/toolchain.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../docs/de/governance.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../docs/de/architecture.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../docs/de/deployment.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../docs/de/sizing.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../docs/de/workflow.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../docs/de/toolchain.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../docs/de/governance.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "README.md",
+          "to": "../../README.md"
+        },
+        {
+          "from": "../docs/de/architecture.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../docs/de/deployment.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../docs/de/workflow.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../docs/de/toolchain.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../docs/de/governance.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../SECURITY.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "architecture.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "deployment.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "sizing.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "workflow.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "toolchain.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "governance.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../en/architecture.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "architecture.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "deployment.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "sizing.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "workflow.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "toolchain.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "governance.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../en/deployment.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "sizing.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "architecture.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "deployment.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "sizing.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "workflow.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "toolchain.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "governance.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../en/governance.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "architecture.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "deployment.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "sizing.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "workflow.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "toolchain.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "governance.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../en/sizing.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "architecture.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "deployment.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "sizing.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "workflow.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "toolchain.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "governance.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../en/toolchain.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "architecture.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "deployment.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "sizing.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "workflow.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "toolchain.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "governance.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../en/workflow.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "sizing.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "architecture.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "deployment.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "sizing.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "workflow.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "toolchain.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "governance.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../de/architecture.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "architecture.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "deployment.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "sizing.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "workflow.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "toolchain.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "governance.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../de/deployment.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "sizing.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "architecture.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "deployment.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "sizing.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "workflow.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "toolchain.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "governance.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../de/governance.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "architecture.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "deployment.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "sizing.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "workflow.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "toolchain.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "governance.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../de/sizing.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "architecture.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "deployment.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "sizing.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "workflow.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "toolchain.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "governance.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../de/toolchain.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "architecture.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "deployment.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "sizing.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "workflow.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "toolchain.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "governance.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "../de/workflow.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "sizing.md",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "rdf/knowledge.ttl",
+          "to": "de2b9bc75ec3-knowledge.ttl"
+        },
+        {
+          "from": "rdf/README.md",
+          "to": "66e4495fb2ef-README.md"
+        }
+      ]
+    },
+    {
+      "source": "projects/github-ofunk-nvidia-federatedcoding-cbc5a21a/documents/ee8d7f45f9d4-deployment.md",
+      "target": "documents/ee8d7f45f9d4-deployment.md",
+      "sha256": "32f0dc67f3ce8af93d465196fc78dc010377633bab6dabb3bbb516368399f2ee",
+      "bytes": 15881,
+      "originalSha256": "4526fff97a72b536f6e83d35751ae3f248c5054c9c2e30adf7b8b09d547631b8",
+      "linkRebasing": [
+        {
+          "from": "architecture.md",
+          "to": "../../docs/de/architecture.md"
+        },
+        {
+          "from": "deployment.md",
+          "to": "../../docs/de/deployment.md"
+        },
+        {
+          "from": "sizing.md",
+          "to": "../../docs/de/sizing.md"
+        },
+        {
+          "from": "workflow.md",
+          "to": "../../docs/de/workflow.md"
+        },
+        {
+          "from": "toolchain.md",
+          "to": "../../docs/de/toolchain.md"
+        },
+        {
+          "from": "governance.md",
+          "to": "../../docs/de/governance.md"
+        },
+        {
+          "from": "../en/deployment.md",
+          "to": "../../docs/en/deployment.md"
+        },
+        {
+          "from": "sizing.md",
+          "to": "../../docs/de/sizing.md"
+        }
+      ]
+    },
+    {
+      "source": "projects/github-ofunk-nvidia-federatedcoding-cbc5a21a/documents/ff3d770745d8-workflow.md",
+      "target": "documents/ff3d770745d8-workflow.md",
+      "sha256": "6519eb1e7004dbf84d1ef9af854a477cd1c72d316f00db07815dd238e291472e",
+      "bytes": 2654,
+      "originalSha256": "f787b33fab9958b39ddd961bc4924053b61eca66ffb72b3dfc5bdc9a0ca3745d",
+      "linkRebasing": [
+        {
+          "from": "architecture.md",
+          "to": "../../docs/de/architecture.md"
+        },
+        {
+          "from": "deployment.md",
+          "to": "../../docs/de/deployment.md"
+        },
+        {
+          "from": "sizing.md",
+          "to": "../../docs/de/sizing.md"
+        },
+        {
+          "from": "workflow.md",
+          "to": "../../docs/de/workflow.md"
+        },
+        {
+          "from": "toolchain.md",
+          "to": "../../docs/de/toolchain.md"
+        },
+        {
+          "from": "governance.md",
+          "to": "../../docs/de/governance.md"
+        },
+        {
+          "from": "../en/workflow.md",
+          "to": "../../docs/en/workflow.md"
+        },
+        {
+          "from": "sizing.md",
+          "to": "../../docs/de/sizing.md"
+        }
+      ]
+    },
+    {
+      "source": "projects/github-ofunk-nvidia-federatedcoding-cbc5a21a/README.md",
+      "target": "IMPORTED_INDEX.md",
+      "sha256": "b1ae17ce440298a0c981f4479bd3ebcaf9cfc12f1298e7c0bf15737b4d96ed9a",
+      "bytes": 3817
+    },
+    {
+      "source": "projects/github-ofunk-nvidia-federatedcoding-cbc5a21a/rules/project-rule-1.md",
+      "target": "rules/project-rule-1.md",
+      "sha256": "990e6926c60841849fea3aacf99044081b7d71aff9c9ca7d2684c9dbb8a326fd",
+      "bytes": 21
+    },
+    {
+      "source": "projects/github-ofunk-nvidia-federatedcoding-cbc5a21a/rules/project-rule-10.md",
+      "target": "rules/project-rule-10.md",
+      "sha256": "3b8b308e6c5ed3bca90d0ea87d9b1ea2af0cfff50d2bdc16a0faa8a9998e8ea5",
+      "bytes": 416
+    },
+    {
+      "source": "projects/github-ofunk-nvidia-federatedcoding-cbc5a21a/rules/project-rule-2.md",
+      "target": "rules/project-rule-2.md",
+      "sha256": "66bf36b573c5a8e7ebb562602640f57d3224540bccec3609a5805cc70af5c65b",
+      "bytes": 1230
+    },
+    {
+      "source": "projects/github-ofunk-nvidia-federatedcoding-cbc5a21a/rules/project-rule-3.md",
+      "target": "rules/project-rule-3.md",
+      "sha256": "62d5eed79143fdc5f3dc1fe4def03dbf483186c37bb8283c963e40f381c8bdbd",
+      "bytes": 1339
+    },
+    {
+      "source": "projects/github-ofunk-nvidia-federatedcoding-cbc5a21a/rules/project-rule-4.md",
+      "target": "rules/project-rule-4.md",
+      "sha256": "1f312f3683cf2908f9675859ec77a7f8b1c4f017c314f1e5885389a72e60aa92",
+      "bytes": 243
+    },
+    {
+      "source": "projects/github-ofunk-nvidia-federatedcoding-cbc5a21a/rules/project-rule-5.md",
+      "target": "rules/project-rule-5.md",
+      "sha256": "1ef0c0a6b9a9fcbf48e8396b4e112d5b1d41091bee7d7922a60ea1b21128d29b",
+      "bytes": 262
+    },
+    {
+      "source": "projects/github-ofunk-nvidia-federatedcoding-cbc5a21a/rules/project-rule-6.md",
+      "target": "rules/project-rule-6.md",
+      "sha256": "dbf3660df648d7188a38c189ccd65ee53579cb7256707e012e847339c650efa2",
+      "bytes": 2681
+    },
+    {
+      "source": "projects/github-ofunk-nvidia-federatedcoding-cbc5a21a/rules/project-rule-7.md",
+      "target": "rules/project-rule-7.md",
+      "sha256": "7c54c4fe1b929ed1af2dec9b358d0c2815aaef471b7844aa9991d2ec7e35b1bb",
+      "bytes": 473
+    },
+    {
+      "source": "projects/github-ofunk-nvidia-federatedcoding-cbc5a21a/rules/project-rule-8.md",
+      "target": "rules/project-rule-8.md",
+      "sha256": "6fc34a449ddd69946d3a833ddd290970e525a9dc628d3e8f4a536c6df553956b",
+      "bytes": 407
+    },
+    {
+      "source": "projects/github-ofunk-nvidia-federatedcoding-cbc5a21a/rules/project-rule-9.md",
+      "target": "rules/project-rule-9.md",
+      "sha256": "7a41d407b6ee39131df9482385547029b7bbfd589aa48628ba79f309d88cd509",
+      "bytes": 729
+    }
+  ],
+  "linkNormalization": "Relative links rebased for the project-owned location. Unpublished historical sources remain text references. originalSha256 retains the verified imported-byte digest."
+}
